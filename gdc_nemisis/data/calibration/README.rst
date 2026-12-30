@@ -12,5 +12,5 @@ Filenames are structed as followed
 
 For example,
 
-  gdctb_nemisis_calib_20220401_20220501
+  gdc_nemisis_calib_20220401_20220501
 

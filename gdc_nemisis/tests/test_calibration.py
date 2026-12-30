@@ -1,6 +1,6 @@
 import pytest
 
-import gdctb_nemisis.calibration as calib
+import gdc_nemisis.calibration as calib
 
 
 def test_calibrate_file():

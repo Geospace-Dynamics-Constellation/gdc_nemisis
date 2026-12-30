@@ -1,7 +1,7 @@
 Documentation
 -------------
 
-This is the documentation for gdctb nemisis.
+This is the documentation for gdc nemisis.
 
 .. toctree::
    :maxdepth: 2

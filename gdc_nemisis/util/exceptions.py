@@ -22,9 +22,9 @@ __all__ = [
 
 class nemisisWarning(Warning):
     """
-    The base warning class from which all GDCTB NEMISIS warnings should inherit.
+    The base warning class from which all GDC NEMISIS warnings should inherit.
 
-    Any warning inheriting from this class is handled by the GDCTB NEMISIS
+    Any warning inheriting from this class is handled by the GDC NEMISIS
     logger. This warning should not be issued in normal code. Use
     "nemisisUserWarning" instead or a specific sub-class.
     """
@@ -32,7 +32,7 @@ class nemisisWarning(Warning):
 
 class nemisisUserWarning(UserWarning, nemisisWarning):
     """
-    The primary warning class for GDCTB NEMISIS.
+    The primary warning class for GDC NEMISIS.
 
     Use this if you do not need a specific type of warning.
     """
